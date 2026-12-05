@@ -27,10 +27,16 @@ int kadanes_algo (int arr[],int n){
    }
    return max_sum;
 }
+int print(){
+    cout<<"HELLO"<<endl;
+
+    return 0;
+}
 
 int main(){
     int n = 9; 
     int arr[9]={-2,1,-3,4,-1,2,1,-5,4};
       
          cout<<"MAX SUM IS"<<" "<<brute_force(arr, n)<<" "<< kadanes_algo(arr,n)<<endl;
+         print();
 }
